@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}
+    <title>Профиль - CS Elite Tournaments</title>
+{% endblock %}
+
+{% block content %}
+    <section id="profile" class="profile">
+        <h2>Профиль</h2>
+        <div class="profile-content">
+            <div class="profile-info">
+                <img src="/static/images/avatar.jpg" alt="Аватар">
+                <h3>Имя пользователя</h3>
+                <p>Email: user@example.com</p>
+                <p>Статус: Активен</p>
+            </div>
+            <div class="profile-actions">
+                <a href="#" class="btn">Редактировать профиль</a>
+                <a href="#" class="btn">Сменить пароль</a>
+            </div>
+        </div>
+    </section>
+{% endblock %}

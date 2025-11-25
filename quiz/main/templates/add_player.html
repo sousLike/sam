@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}
+    <title>Добавить игрока - CS Elite Tournaments</title>
+{% endblock %}
+
+{% block content %}
+    <section id="add-player" class="add-player">
+        <h2>Добавить нового игрока</h2>
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit" class="btn">Добавить</button>
+        </form>
+        <a href="{% url 'player_list' %}" class="btn">Перейти к списку игроков</a>
+    </section>
+{% endblock %}

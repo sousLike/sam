@@ -1,0 +1,18 @@
+<!-- main/templates/player_list.html -->
+
+{% extends "base.html" %}
+
+{% block title %}
+    <title>Список игроков - CS Elite Tournaments</title>
+{% endblock %}
+
+{% block content %}
+    <section id="player-list" class="player-list">
+        <h2>Список игроков</h2>
+        <ul>
+            {% for player in players %}
+                <li>{{ player.name }} ({{ player.nickname }})</li>
+            {% endfor %}
+        </ul>
+    </section>
+{% endblock %}
